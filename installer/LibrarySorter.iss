@@ -23,6 +23,8 @@ UninstallDisplayIcon={app}\LibrarySorter.exe
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+; shown before installing: what the program connects to (PRIVACY.md at the repo root)
+InfoBeforeFile=..\PRIVACY.md
 
 [Tasks]
 Name: "desktopicon"; Description: "Create a desktop shortcut"; Flags: unchecked

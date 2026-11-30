@@ -2,6 +2,11 @@
 
 All notable changes to Library Sorter for Steam. The release notes on GitHub are taken from this file.
 
+## [Unreleased]
+
+- Privacy statement (`PRIVACY.md`), shown by the installer before installing.
+- Code signing policy in the README.
+
 ## [1.0] - 2026-11-30
 
 First public release.
