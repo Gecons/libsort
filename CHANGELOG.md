@@ -5,7 +5,7 @@ All notable changes to Library Sorter for Steam. The release notes on GitHub are
 ## [Unreleased]
 
 - Privacy statement (`PRIVACY.md`), shown by the installer before installing.
-- Code signing policy in the README.
+- README explains the SmartScreen warning and how to verify a download.
 
 ## [1.0] - 2026-11-30
 

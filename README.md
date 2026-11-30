@@ -54,13 +54,9 @@ If Steam has never stored a sort name for your account, the program tells you to
 
 See [PRIVACY.md](PRIVACY.md) for the full list. In short: the program talks to Steam's store and Web API (prices, reviews, release dates, game names), and to GitHub to look for a newer version (you can switch that off in Settings). Nothing else leaves your PC. There is no account and no tracking. An API key, if you add one, is only stored in your own settings file.
 
-## Code signing policy
+## Windows warnings
 
-Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org). *(Applies once signing is active; the first releases are unsigned.)*
-
-- Only the program's own Windows files, built by GitHub Actions from this repository, are signed.
-- Team roles: Gecons is the author, reviewer and approver. Every signed release is approved manually.
-- Privacy: see [PRIVACY.md](PRIVACY.md). The installer shows it before installing.
+The program is not code-signed, so Windows SmartScreen may say "Windows protected your PC" the first time you run the installer. Click **More info**, then **Run anyway**. To be sure the file is the real one, check it against `SHA256SUMS.txt` or run the `gh attestation verify` command above, which proves it was built from this repository by GitHub Actions.
 
 ## Something stopped working?
 
