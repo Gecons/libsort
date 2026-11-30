@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Keeps the commit-pinned actions in the workflows up to date (it opens a pull request; nothing changes by itself).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

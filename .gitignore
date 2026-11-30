@@ -1,0 +1,31 @@
+# build output
+build/
+dist/
+installer-out/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# the program's own data (normally lives in %APPDATA%\LibrarySorter, but keep it out of git if it ever sits next to the script)
+sorter_config.json
+reviews.json
+prices.json
+release_dates.json
+library.json
+names.json
+hidden_games.json
+custom_names.json
+shown_games.json
+no_store_page.json
+pending_changes.json
+sorter_bundle.json
+reviews_error.txt
+missing_dates.txt
+error.log*
+applied/
+data/
+portable.txt
+
+# private notes
+HANDOFF.md
+.env

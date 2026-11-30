@@ -1,0 +1,37 @@
+name: Something is wrong
+description: A crash, wrong numbers, prices or reviews not loading, Steam files not accepted
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Steam changes things now and then, so reports like "reviews stopped loading" are useful. Thank you!
+        **Never paste your API key or the contents of sorter_config.json.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw. The text of any message box helps.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Program version
+      description: Tools > About
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you run it?
+      options: ["Installer", "Portable zip", "From source (python sorter.py)"]
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: error.log (if there is one)
+      description: Tools > Open data folder, then open error.log and paste it here.
+      render: text
