@@ -78,10 +78,10 @@ def run(root):
     # an error inside a window callback is logged, not lost
     root.after(10, lambda: 1 / 0)
     seen_note = False
-    for _ in range(60):                     # poll: the status line can be rewritten by later events, so catch it while it shows
-        pump(root, 0.05)
+    for _ in range(600):                    # check after every single event: later events rewrite the status line within a few ms
+        root.update(); real_sleep(0.005)
         seen_note = seen_note or any("error.log" in t for t in prog_text(root))
-        if seen_note and os.path.exists(os.path.join(data, "error.log")): break
+        if seen_note: break
     log = open(os.path.join(data, "error.log")).read()
     assert "ZeroDivisionError" in log and "Library Sorter for Steam 1.0" in log
     assert seen_note
